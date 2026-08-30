@@ -1,4 +1,4 @@
-# 🐆 Yaguar — Магнитола для скутера
+# 🐆 Yaguar — Магнитола
 
 **Автор:** [dvasington77](https://github.com/dvasington77-commits)
 
